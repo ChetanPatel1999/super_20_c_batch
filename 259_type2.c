@@ -7,7 +7,7 @@ void greatestNum(int a, int b)
         printf("gretest num = %d\n", a);
     }
     else
-    {
+    {    
         printf("gretest num = %d\n", b);
     }
 }
